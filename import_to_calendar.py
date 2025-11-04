@@ -143,7 +143,7 @@ def print_import_instructions(csv_filename):
 4. 「ファイルを選択」で {csv_filename} を選択
 
 5. インポート先カレンダーを選択:
-   d49be6b65cf77fd1499456f0e94d190288aa8a6a7dea4642d7bbddcabd3632eb@group.calendar.google.com
+   [あなたのカレンダーID]
 
 6. 「インポート」をクリック
 

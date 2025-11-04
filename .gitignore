@@ -46,3 +46,12 @@ tmp/
 # Large CSV files (keep only the main one)
 tide_schedule_1days.csv
 tide_schedule_3days.csv
+
+# Sensitive files
+credentials.json
+token.json
+service-account-key.json
+*.key
+*.pem
+.env
+.env.local
